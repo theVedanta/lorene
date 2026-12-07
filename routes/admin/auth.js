@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const Admin = require("../../models/admin");
 const jwt = require("jsonwebtoken");
-const bcrypt = require("bcrypt");
+const bcrypt = require("bcryptjs");
 
 router.get("/", (req, res) => {
   res.render("admin/auth", { message: false });
